@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mist1985.github.io/Watches3d/sitemap.xml
